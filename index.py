@@ -6,7 +6,7 @@ from keras import models,layers
 
 
 
-directory = r"vehicle-detection\Dataset\vehicle-classification\versions\1\Vehicles"
+directory = r"Dataset\vehicle-classification\versions\1\Vehicles"
 
 train_data=ks.utils.image_dataset_from_directory(
     directory,
