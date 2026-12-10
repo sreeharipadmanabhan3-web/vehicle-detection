@@ -11,7 +11,7 @@ with open("class_names.json") as f:
     class_names = json.load(f)
 
 
-img = load_img("img2.jpg", target_size=(128, 128))
+img = load_img("auto.jpg", target_size=(128, 128))
 img = np.expand_dims(img_to_array(img), axis=0)
 
 
