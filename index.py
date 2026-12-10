@@ -36,7 +36,7 @@ model=models.Sequential([
     layers.Conv2D(64,(3,3),activation="relu"),
     layers.MaxPooling2D(),
 
-    layers.Conv2D(6128,(3,3),activation="relu"),
+    layers.Conv2D(128,(3,3),activation="relu"),
     layers.MaxPooling2D(),
     layers.Flatten(),
     layers.Dense(128,activation="relu"),
@@ -52,11 +52,11 @@ model.compile(
 )
 model.summary
 
-history=model.fit(
-    train_data=val_data,
+history = model.fit(
+    x=train_data,
+    validation_data=val_data,
     epochs=15
-    
-    )
+)
 loss,accuracy=model.evaluate(val_data)
 print("accuracy",accuracy * 100,"%")
 model.save("vehicle_model.keras")
